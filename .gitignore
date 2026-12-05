@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Réglages personnels de l'éditeur
+.vscode/
+
+# Offres brutes (on ne publie que des statistiques)
+data/raw/
